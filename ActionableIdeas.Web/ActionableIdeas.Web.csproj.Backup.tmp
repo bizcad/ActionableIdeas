@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>220823a0-487f-4975-ad42-d4daee190eb4</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ActionableIdeas.ServiceDefaults\ActionableIdeas.ServiceDefaults.csproj" />
+  </ItemGroup>
+
+</Project>

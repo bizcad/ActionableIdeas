@@ -1,0 +1,29 @@
+## Rider IDE
+.idea/
+*.sln.iml
+
+## Visual Studio
+.vs/
+bin/
+obj/
+*.user
+
+## Visual Studio Code
+.vscode/
+
+## Application Secrets & Sensitive Config
+# CRITICAL: Never commit connection strings, passwords, or API keys
+ApplicationInfo/
+secrets.json
+*.env
+*.env.local
+.secrets/
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+## Output
+dist/
+out/

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ActionableIdeas.ApiService/ActionableIdeas.ApiService.csproj" />
+  <Project Path="ActionableIdeas.AppHost/ActionableIdeas.AppHost.csproj" />
+  <Project Path="ActionableIdeas.ServiceDefaults/ActionableIdeas.ServiceDefaults.csproj" />
+  <Project Path="ActionableIdeas.Web/ActionableIdeas.Web.csproj" />
+</Solution>

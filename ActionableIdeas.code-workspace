@@ -1,0 +1,21 @@
+{
+  "folders": [
+    {
+      "path": ".",
+      "name": "ActionableIdeas"
+    }
+  ],
+  "settings": {
+    "dotnet.defaultSolutionOrFolder": "ActionableIdeas/ActionableIdeas.slnx",
+    "files.exclude": {
+      "**/bin": true,
+      "**/obj": true,
+      "**/.vs": true
+    },
+    "search.exclude": {
+      "**/bin": true,
+      "**/obj": true,
+      "**/.vs": true
+    }
+  }
+}
