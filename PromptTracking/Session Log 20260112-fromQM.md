@@ -2869,7 +2869,7 @@ What's your timeline in mind?
 
 ## Other answers to questions you have not asked
 1. Db 
-- ConnectionString "ConnectionStrings:DefaultConnection": "Data Source=DESKTOP-NIBJESD\\SQLEXPRESS;Initial Catalog=ActionableDb;User ID=sa;Password=usPjGL#d;Trusted_Connection=true;Encrypt=false",
+- ConnectionString "ConnectionStrings:DefaultConnection": "Data Source=DESKTOP-NIBJESD\\SQLEXPRESS;Initial Catalog=ActionableDb;User ID=sa;Password=<-Redacted->;Trusted_Connection=true;Encrypt=false",
 - put it in UserSecrets
 - Db has not been created.  Let me know if you want it created.
 2. Azure subscription and resources

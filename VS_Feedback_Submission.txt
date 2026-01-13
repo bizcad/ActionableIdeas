@@ -1,0 +1,20 @@
+
+This document summarizes a multi-hour attempt to diagnose why the Aspire dashboard shows the Blazor web app resource (`webfrontend`) as **Unhealthy** and why breakpoints in `ActionableIdeas.Web\Program.cs` were not being hit, even though the web project appears to be running.
+[Screen Shot 2026-01-13 at 02.08.49.308 PM.png](https://aka.ms/dc/file?name=B9ddcba56f85f40048f2de20f475138dd639039406227262598_Screen_Shot_2026-01-13_at_02.08.49.308_PM.png&tid=9ddcba56f85f40048f2de20f475138dd639039406227262598)
+
+[Feedback_Aspire_HealthCheck_Debugging.txt](https://aka.ms/dc/file?name=B5abe7575d30e46c6973e4c2736224a05639039405437582480_Feedback_Aspire_HealthCheck_Debugging.txt&tid=5abe7575d30e46c6973e4c2736224a05639039405437582480)
+[Visual Studio and System info.txt](https://aka.ms/dc/file?name=Bad5a67a0700d460799544e6b55b9fa51639039405691453264_Visual_Studio_and_System_info.txt&tid=ad5a67a0700d460799544e6b55b9fa51639039405691453264)
+
+The app is a public repo on github and may be found at: https://github.com/bizcad/ActionableIdeas
+
+The two text files are markdown files renamed so they could be added to this feedback. The repo is the one and only create and push for you use in improving Aspire, Blazor and Visual Studio.  It has no license because it is a WIP and is non-functional. 
+[severity:I’m unable to use this version] [regression] [worked-in:Insiders 11312.210]
+This document summarizes a multi-hour attempt to diagnose why the Aspire dashboard shows the Blazor web app resource (webfrontend) as Unhealthy and why breakpoints in ActionableIdeas.Web\Program.cs were not being hit, even though the web project appears to be running.
+Screen Shot 2026-01-13 at 02.08.49.308 PM.png
+
+Feedback_Aspire_HealthCheck_Debugging.txt
+Visual Studio and System info.txt
+
+The app is a public repo on github and may be found at: https://github.com/bizcad/ActionableIdeas
+
+The two text files are markdown files renamed so they could be added to this feedback. The repo is the one and only create and push for you use in improving Aspire, Blazor and Visual Studio. It has no license because it is a WIP and is non-functional.

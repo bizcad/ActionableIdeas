@@ -14,7 +14,7 @@
 # Open SQL Server Management Studio or use sqlcmd
 # Create database (EF will auto-migrate schema on first run, but you can pre-create)
 
-sqlcmd -S "DESKTOP-NIBJESD\SQLEXPRESS" -U sa -P "usPjGL#d"
+sqlcmd -S "DESKTOP-NIBJESD\SQLEXPRESS" -U sa -P "<-Redacted->#d"
 GO
 
 CREATE DATABASE ActionableInfoDb;

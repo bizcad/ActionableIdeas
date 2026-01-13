@@ -20,7 +20,7 @@ Then open:
 
 1. **Create database**:
    ```powershell
-   sqlcmd -S "DESKTOP-NIBJESD\SQLEXPRESS" -U sa -P "usPjGL#d"
+   sqlcmd -S "DESKTOP-NIBJESD\SQLEXPRESS" -U sa -P "<-Redacted->"
    # CREATE DATABASE ActionableInfoDb;
    ```
 

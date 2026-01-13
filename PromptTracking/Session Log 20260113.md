@@ -99,7 +99,7 @@ Made changes.
 [Upgrade instructions]  https://aka.ms/dotnet/aspire/update-latest
 
 ## Database connection string.
-- I have found several files where the db password "usPjGL#d" is quoted.
+- I have found several files where the db password "<-Redacted->" is quoted.
 - Bad idea. These references to the connection string or password should be in a folder that is included in .gitignore so they do not end up in the repo which has not been initialized yet.
 
 ## Please Add

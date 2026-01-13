@@ -49,7 +49,7 @@ GO
 "@
 
     try {
-        $sqlCmd | sqlcmd -S "DESKTOP-NIBJESD\SQLEXPRESS" -U sa -P "usPjGL#d" -ErrorAction Stop | Out-Null
+        $sqlCmd | sqlcmd -S "DESKTOP-NIBJESD\SQLEXPRESS" -U sa -P "<-Redacted->" -ErrorAction Stop | Out-Null
         Write-Host "  ✓ Database ready" -ForegroundColor Green
     }
     catch {
